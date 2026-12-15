@@ -1,0 +1,6 @@
+# Rendering and mixing (Python 3.13)
+numpy==2.5.3
+opencv-python==5.0.0.93
+Pillow==12.3.0
+scipy==1.18.1
+soundfile==0.14.0
