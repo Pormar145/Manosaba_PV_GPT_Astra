@@ -1,0 +1,45 @@
+# Keep game assets local, but keep directory placeholders
+art/*
+!art/.gitkeep
+sound/*
+!sound/.gitkeep
+
+# Local tools, extracted data and render intermediates
+work/
+lib.py
+aud.py
+prep.py
+textures.py
+decode.c
+
+# Artwork, audio and video exports
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.wav
+*.ogg
+*.mp3
+*.m4a
+*.mp4
+*.mov
+*.mkv
+*.bundle
+
+# Compiled files and local Python environment
+__pycache__/
+*.py[cod]
+*.dll
+*.exe
+*.obj
+*.o
+*.so
+.venv/
+venv/
+.env
+.env.*
+*.log
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
